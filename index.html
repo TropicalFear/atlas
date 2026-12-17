@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATLAS</title>
+<style>
+  :root { color-scheme: light dark; --paper:light-dark(#eef1ee,#0f1b26); --ink:light-dark(#17232f,#e6ece9); --ink2:light-dark(#4b5a66,#a5b3bb); --sea:light-dark(#1f6f78,#55b6bf); --rule:light-dark(#cdd5d1,#273846); }
+  :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 64ch; margin: 0 auto; padding: 56px 24px 80px; }
+  .mark { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.18em; font-size:14px; text-decoration:none; color:var(--ink); }
+  
+  h1 { font-size: 34px; line-height:1.15; letter-spacing:-.01em; margin: 40px 0 8px; }
+  h2 { font-size: 19px; margin: 32px 0 4px; }
+  p, li { color: var(--ink2); }
+  a { color: var(--sea); }
+  .updated { font-size: 14px; color: var(--ink2); margin: 0 0 24px; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 14px; display:flex; gap:20px; }
+</style>
+</head>
+<body>
+<main>
+<a class="mark" href="./"><svg viewBox="0 0 512 512" width="28" height="28" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#17232f"/><circle cx="256" cy="256" r="150" fill="none" stroke="#55b6bf" stroke-width="22"/><path d="M256 92v328M92 256h328" stroke="#55b6bf" stroke-width="10" opacity=".45"/><path d="M256 150 316 330 256 300 196 330Z" fill="#eef1ee"/></svg>ATLAS</a>
+<h1>A private dashboard for one person's life and creative work.</h1>
+<p>ATLAS is a personal dashboard that runs on its owner's own computer. It brings together the numbers and comments from their YouTube channel, Instagram account, Facebook Page and TikTok, their Google Calendar, Google Tasks and Apple Reminders, their WHOOP recovery and sleep, plus habits, goals and the local weather, so one screen shows what needs attention today.</p>
+<p>ATLAS is not a public service. There are no sign-ups and no other users: it is built for, and used only by, the person who runs it.</p>
+<h2>What it reads</h2>
+<ul>
+<li>Statistics for the owner's own YouTube videos, Instagram posts and reels, Facebook Page posts and TikTok videos, read-only.</li>
+<li>Comments on the owner's YouTube videos, Instagram posts and Facebook Page posts, read-only. Replies are written on each platform, not in ATLAS.</li>
+<li>The owner's Google Calendar events, read-only, and their Google Tasks, kept in sync with ATLAS.</li>
+<li>The owner's WHOOP recovery, strain, sleep and workouts, read-only.</li>
+</ul>
+<p>Everything stays on the owner's computer. See the <a href="privacy.html">privacy policy</a> for the details.</p>
+<footer><a href="./">About</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></footer>
+</main>
+</body>
+</html>
